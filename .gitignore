@@ -1,0 +1,42 @@
+# Ignore build output
+bin/
+obj/
+*.user
+*.suo
+*.vspscc
+*.vssscc
+*.dbmdl
+
+# Ignore Visual Studio files
+.vs/
+*.ncrunch*
+*.vscode/
+*.DS_Store
+
+# Ignore publish profiles
+Properties/PublishProfiles/
+
+# Ignore NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# Ignore logs
+*.log
+
+# Ignore secrets and sensitive config
+appsettings.*.json
+secrets.json
+
+# Ignore backup files
+*.bak
+
+# Ignore test results
+TestResults/
+*.trx
+
+# Ignore other IDE files
+.idea/
+*.swp
+*.tmp
+*.orig
